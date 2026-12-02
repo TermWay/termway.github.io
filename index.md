@@ -75,11 +75,12 @@ Trainings co-created with the ANFH, the French association for the continuing tr
 - **Annual appraisal interview (entretien professionnel):** a serious game in the ANFH mobile app that prepares hospital staff for their interview, and two short modules for appraisers on the ANFH e-learning platform ([Simango news, archived](https://web.archive.org/web/20210712130226/https://simango.fr/actualites/formation-entretien-professionnel/)).
 - **Antigen test:** a free training for ANFH members, made with ANFH PACA and the regional health agency ARS PACA, and validated by the French Society for Microbiology ([Simango news, archived](https://web.archive.org/web/20210422142539/https://simango.fr/actualites/nouvelle-formation-test-antigenique-proposee-par-lanfh-et-simango/)).
 
-<img src="assets/images/simango/anfh-hospital.jpg" alt="ANFH project: 3D hospital floor to explore" width="600">
+<img src="assets/images/simango/anfh-hospital.jpg" alt="Appraisal interview serious game: the hospital floor to explore" width="424">
+<img src="assets/images/simango/anfh-report.jpg" alt="Appraisal interview serious game: discovering the interview report form" width="424">
 
 Both mobile apps are cross-platform (Web, Android, iOS) and compatible with SCORM learning platforms. I designed and built many custom Visual Scripting nodes for them, and set up GitLab CI to speed up production.
 
-*Images from Simango's website (2020-2021), via the Internet Archive.*
+*Images: Simango (2020-2021), most of them from its archived website (Internet Archive).*
 
 # Independent (2019-2020)  
 
