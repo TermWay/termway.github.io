@@ -65,16 +65,18 @@ Simango's first virtual reality app for healthcare staff (Oculus Go, Pico G2). I
 
 Simango's first mobile app, a free training on COVID-19 testing for care assistants, first-aiders, firefighters and health students, available since July 2020 and validated by the ANFH ([Maddyness](https://www.maddyness.com/2021/04/29/simango-formation-sante-realite-virtuelle/)).
 
-<img src="assets/images/simango/simangomobile-dressing.png" alt="SimangoMobile: put on protective equipment in the right order" width="320">
-<img src="assets/images/simango/simangomobile-covid.png" alt="SimangoMobile: COVID-19 precautions question" width="320">
+<img src="assets/images/simango/simangomobile-swab.png" alt="SimangoMobile: nasopharyngeal swab training in 3D" width="424">
+<img src="assets/images/simango/simangomobile-phone.png" alt="SimangoMobile home screen on a phone" width="424">
 
 ## ANFH project
 
 Free mobile trainings for ANFH members, made with ANFH PACA and ARS PACA: nasopharyngeal sampling for the RT-PCR test, then the antigen test, validated by the French Society for Microbiology. They ran on the ANFH learning platform and in the Simango app ([Simango news, archived](https://web.archive.org/web/20210422142539/https://simango.fr/actualites/nouvelle-formation-test-antigenique-proposee-par-lanfh-et-simango/)).
 
+<img src="assets/images/simango/anfh-hospital.jpg" alt="ANFH project: 3D hospital floor to explore" width="600">
+
 Both mobile apps are cross-platform (Web, Android, iOS) and compatible with SCORM learning platforms. I designed and built many custom Visual Scripting nodes for them, and set up GitLab CI to speed up production.
 
-*Images from Simango's website and App Store page (2020-2023), via the Internet Archive.*
+*Images from Simango's website (2020-2021), via the Internet Archive.*
 
 # Independent (2019-2020)  
 
