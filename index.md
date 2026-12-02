@@ -52,11 +52,12 @@ Development for other studios.
 
 # Simango (2020-2021)
 
-Unity 3D developer, Rennes.
+Unity 3D developer, Rennes. Simango, a Rennes startup, trains healthcare staff with virtual reality, serious games and mobile learning.
 
-- **VR serious game for medical training** (Oculus Go, Pico G2): a large share of the development, and a redesign of its interface.
-- **Cross-platform training app** (Web, Android, iOS) compatible with SCORM learning platforms: designed and built many custom Visual Scripting nodes.
-- **Continuous integration:** set up GitLab CI to speed up production.
+- **VR training app** (Oculus Go, Pico G2): Simango's first virtual reality app for healthcare staff. I did a large share of its development and redesigned its interface.
+- **SimangoMobile:** Simango's first mobile app, a free training on COVID-19 testing for care assistants, first-aiders, firefighters and health students, available since July 2020 and validated by the ANFH ([Maddyness](https://www.maddyness.com/2021/04/29/simango-formation-sante-realite-virtuelle/)).
+- **ANFH project:** a mobile training app for the ANFH, the French association for the continuing training of hospital staff.
+- Both mobile apps are cross-platform (Web, Android, iOS) and compatible with SCORM learning platforms. I designed and built many custom Visual Scripting nodes for them, and set up GitLab CI to speed up production.
 
 # Independent (2019-2020)  
 
