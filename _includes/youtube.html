@@ -1,8 +1,1 @@
-<iframe 
-    src="https://www.youtube.com/embed/{{ include.id }}" 
-    width="{{ include.width | default: 860}}" 
-    height="{{ include.height | default: 484}}"
-    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-    frameborder="0" 
-    allowfullscreen>
-</iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/{{ include.id }}" title="{{ include.title | default: "YouTube video" }}" width="{{ include.width | default: 860 }}" height="{{ include.height | default: 484 }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
