@@ -14,6 +14,11 @@ layout: default
 
 Senior Unity developer, Saint-Malo. Avatar Medical Vision turns CT and MRI scans into interactive 3D models that surgeons use to plan operations, on a screen, in VR or on a glasses-free 3D display. It is a class II medical device, FDA-cleared and CE-marked, built with Unity and C#/.NET.
 
+{% include youtube_split.html id="F0SCcl3dvb4" %}
+{% include youtube_split.html id="svKYZxbvmAo" %}
+
+*Eonis Vision and the product trailer, from [Avatar Medical's YouTube channel](https://www.youtube.com/channel/UCF7PNOgPJH6-Y_qPf-9Q1jg).*
+
 - **Lead developer** of Avatar Medical Vision, the company's flagship product, and member of its steering group. I ran the release process for 10 official releases, including the major 2.0 version.
 - **Glasses-free 3D:** I built the first Leia SDK prototype, then the patient consultation mode, where a second screen mirrors the 3D view for the patient. The consultation mode is part of Eonis Vision, the Avatar Medical and Barco solution named a [CES Innovation Awards 2026 Honoree](https://www.ces.tech/ces-innovation-awards/2026/eonis-vision/) ([Barco press release](https://www.barco.com/en/news/press-releases/2026/eonis-vision-3d-ces-2026-innovation-award)). Co-inventor of the related US patent [US 12,605,062 B1](https://patents.google.com/patent/US12605062B1/en).
 - **Internationalisation:** designed and built the French/English internationalisation of the interface.
@@ -48,12 +53,6 @@ Unity 3D developer, Rennes.
 - **VR serious game for medical training** (Oculus Go, Pico G2): a large share of the development, and a redesign of its interface.
 - **Cross-platform training app** (Web, Android, iOS) compatible with SCORM learning platforms: designed and built many custom Visual Scripting nodes.
 - **Continuous integration:** set up GitLab CI to speed up production.
-
-# Personal projects
-
-- [Coccinelle Player](https://github.com/TermWay/coccinelle-player): desktop player and command line that upscale videos and images with AMD FSR Upscaling 4 on Radeon RX 9000 cards (Windows, Vulkan).
-- [unity-ide-antigravity](https://github.com/TermWay/unity-ide-antigravity): Unity Editor integration for the Antigravity IDE (executable discovery, .csproj generation, IntelliSense through OmniSharp).
-- [EditorTools](https://github.com/TermWay/EditorTools): a collection of Unity editor utilities.
 
 # Independent (2019-2020)  
 
