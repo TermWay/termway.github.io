@@ -2,7 +2,58 @@
 layout: default
 ---
 
-# Portfolio
+# Quentin Petit
+
+**Senior Unity developer · Virtual and augmented reality**
+
+12 years of real-time 3D development in virtual and augmented reality, mostly with Unity and C#: research (Inria, INSA Rennes, CNRS), video games and medical software.
+
+[LinkedIn](https://www.linkedin.com/in/quentin-petit-irvr) | [GitHub](https://github.com/TermWay)
+
+# Avatar Medical (2024-2026)
+
+Senior Unity developer, Saint-Malo. Avatar Medical Vision turns CT and MRI scans into interactive 3D models that surgeons use to plan operations, on a screen, in VR or on a glasses-free 3D display. It is a class II medical device, FDA-cleared and CE-marked, built with Unity and C#/.NET.
+
+- **Lead developer** of Avatar Medical Vision, the company's flagship product, and member of its steering group. I ran the release process for 10 official releases, including the major 2.0 version.
+- **Glasses-free 3D:** I built the first Leia SDK prototype, then the patient consultation mode, where a second screen mirrors the 3D view for the patient. The consultation mode is at the heart of Eonis Vision, the Avatar Medical and Barco solution named a [CES Innovation Awards 2026 Honoree](https://www.ces.tech/ces-innovation-awards/2026/eonis-vision/) ([Barco press release](https://www.barco.com/en/news/press-releases/2026/eonis-vision-3d-ces-2026-innovation-award)). Co-inventor of the related US patent [US 12,605,062 B1](https://patents.google.com/patent/US12605062B1/en).
+- **Internationalisation:** designed and built the French/English internationalisation of the interface.
+- **Regulated maintenance:** over 100 bugs fixed, quality non-conformities handled, changes in answer to FDA requests.
+- **Augmented reality on Magic Leap 2:** built a sensor recorder end to end (cameras, depth, IMU, head pose) and its Python viewer; implemented ArUco marker tracking and live angle guidance for a shoulder surgery demo.
+- **AI-assisted development:** created Claude Code skills, one of which takes a Jira ticket to a tested draft pull request.
+
+# Sentry Games (2022-2024)
+
+Software engineer in a video game studio, Rennes. Unity and C#.
+
+## Cellyon: Boss Confrontation
+
+Multiplayer game released on Steam in 2022 (Unity, Steam SDK, PlayFab), finalised with the team. I implemented the expedition mode, fixed many multiplayer bugs and built test tools (automated tests, several local sessions on one PC).
+
+<iframe src="https://store.steampowered.com/widget/802120/" frameborder="0" width="646" height="190"></iframe>
+
+## Game prototypes: OBEC and Aurore
+
+I led the architecture of these prototypes, did much of the URP post-processing and the outline effects, and set up the Visual Scripting scenario system.
+
+<iframe src="https://store.steampowered.com/widget/2689450/" frameborder="0" width="646" height="190"></iframe>
+
+## Contract work
+
+Development for other studios.
+
+# Simango (2020-2021)
+
+Unity 3D developer, Rennes.
+
+- **VR serious game for medical training** (Oculus Go, Pico G2): a large share of the development, and a redesign of its interface.
+- **Cross-platform training app** (Web, Android, iOS) compatible with SCORM learning platforms: designed and built many custom Visual Scripting nodes.
+- **Continuous integration:** set up GitLab CI to speed up production.
+
+# Personal projects
+
+- [Coccinelle Player](https://github.com/TermWay/coccinelle-player): desktop player and command line that upscale videos and images with AMD FSR Upscaling 4 on Radeon RX 9000 cards (Windows, Vulkan).
+- [unity-ide-antigravity](https://github.com/TermWay/unity-ide-antigravity): Unity Editor integration for the Antigravity IDE (executable discovery, .csproj generation, IntelliSense through OmniSharp).
+- [EditorTools](https://github.com/TermWay/EditorTools): a collection of Unity editor utilities.
 
 # Independent (2019-2020)  
 
@@ -22,7 +73,7 @@ layout: default
 {% include driveimg_split.html id="1Dd4isPZQTyOde7VmWxZv6inKEJhq8xpY" %}
 {% include driveimg_split.html id="16OG4R2qZPqSa-vNKXZbw-jqmGZytSj2F" %}
 
-# VR engineer (2013-2019)
+# VR research engineer, IRISA (2013-2019)
 
 ## Scale1 demonstrators
 
