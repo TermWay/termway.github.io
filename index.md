@@ -70,7 +70,10 @@ Simango's first mobile app, a free training on COVID-19 testing for care assista
 
 ## ANFH project
 
-Free mobile trainings for ANFH members, made with ANFH PACA and ARS PACA: nasopharyngeal sampling for the RT-PCR test, then the antigen test, validated by the French Society for Microbiology. They ran on the ANFH learning platform and in the Simango app ([Simango news, archived](https://web.archive.org/web/20210422142539/https://simango.fr/actualites/nouvelle-formation-test-antigenique-proposee-par-lanfh-et-simango/)).
+Trainings co-created with the ANFH, the French association for the continuing training of hospital staff:
+
+- **Annual appraisal interview (entretien professionnel):** a serious game in the ANFH mobile app that prepares hospital staff for their interview, and two short modules for appraisers on the ANFH e-learning platform ([Simango news, archived](https://web.archive.org/web/20210712130226/https://simango.fr/actualites/formation-entretien-professionnel/)).
+- **Antigen test:** a free training for ANFH members, made with ANFH PACA and the regional health agency ARS PACA, and validated by the French Society for Microbiology ([Simango news, archived](https://web.archive.org/web/20210422142539/https://simango.fr/actualites/nouvelle-formation-test-antigenique-proposee-par-lanfh-et-simango/)).
 
 <img src="assets/images/simango/anfh-hospital.jpg" alt="ANFH project: 3D hospital floor to explore" width="600">
 
