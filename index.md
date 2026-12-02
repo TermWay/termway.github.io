@@ -15,9 +15,9 @@ layout: default
 Senior Unity developer, Saint-Malo. Avatar Medical Vision turns CT and MRI scans into interactive 3D models that surgeons use to plan operations, on a screen, in VR or on a glasses-free 3D display. It is a class II medical device, FDA-cleared and CE-marked, built with Unity and C#/.NET.
 
 {% include youtube_split.html id="F0SCcl3dvb4" %}
-{% include youtube_split.html id="svKYZxbvmAo" %}
+{% include youtube_split.html id="6iptqyVabHo" %}
 
-*Eonis Vision and the product trailer, from [Avatar Medical's YouTube channel](https://www.youtube.com/channel/UCF7PNOgPJH6-Y_qPf-9Q1jg).*
+*Eonis Vision, and an aortic dissection case rendered in Avatar Medical Vision, from [Avatar Medical's YouTube channel](https://www.youtube.com/channel/UCF7PNOgPJH6-Y_qPf-9Q1jg).*
 
 - **Lead developer** of Avatar Medical Vision, the company's flagship product, and member of its steering group. I ran the release process for 10 official releases, including the major 2.0 version.
 - **Glasses-free 3D:** I built the first Leia SDK prototype, then the patient consultation mode, where a second screen mirrors the 3D view for the patient. The consultation mode is part of Eonis Vision, the Avatar Medical and Barco solution named a [CES Innovation Awards 2026 Honoree](https://www.ces.tech/ces-innovation-awards/2026/eonis-vision/) ([Barco press release](https://www.barco.com/en/news/press-releases/2026/eonis-vision-3d-ces-2026-innovation-award)). Co-inventor of the related US patent [US 12,605,062 B1](https://patents.google.com/patent/US12605062B1/en).
