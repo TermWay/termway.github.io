@@ -32,13 +32,13 @@
         Array.prototype.slice.call(main.children).forEach(function (el) {
           if (el.tagName === 'H1') {
             var text = el.textContent.trim();
-            var m = text.match(/^(.*?)\s*\((\d{4})\s*-\s*(\d{4})\)$/);
+            var m = text.match(/^(.*?)\s*\((\d{4})(?:\s*-\s*(\d{4}))?\)$/);
             var name = m ? m[1] : text;
             if (m) {
               el.textContent = name + ' ';
               var period = document.createElement('span');
               period.className = 'period';
-              period.textContent = m[2] + ' – ' + m[3];
+              period.textContent = m[3] ? m[2] + ' – ' + m[3] : m[2];
               el.appendChild(period);
             }
             if (!el.id) el.id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

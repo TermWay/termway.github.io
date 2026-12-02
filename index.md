@@ -97,7 +97,7 @@ Both mobile apps are cross-platform (Web, Android, iOS) and compatible with SCOR
 
 *Images: Simango (2020-2021), most of them from its archived website (Internet Archive).*
 
-# Independent (2019-2020)
+# Personal project (2019)
 
 ## Unity asset: TimeframeUI
 
