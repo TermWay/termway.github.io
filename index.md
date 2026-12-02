@@ -58,8 +58,8 @@ Unity 3D developer, Rennes. Simango, a Rennes startup, trains healthcare staff w
 
 Simango's first virtual reality app for healthcare staff (Oculus Go, Pico G2). I did a large share of its development and redesigned its interface.
 
-<img src="assets/images/simango/vr-transfusion-briefing.jpg" alt="Simango VR training: scenario briefing at the patient's bedside" width="424">
-<img src="assets/images/simango/vr-transfusion-patient.jpg" alt="Simango VR training: checking the patient before a transfusion" width="424">
+<img src="assets/images/simango/vr-demo-headset.jpg" alt="Simango VR training on a headset, with the in-headset view" width="424">
+<img src="assets/images/simango/vr-care-scenario.jpg" alt="Simango VR training: care scenario in a patient room, with a timer" width="424">
 
 ## SimangoMobile
 
@@ -71,9 +71,6 @@ Simango's first mobile app, a free training on COVID-19 testing for care assista
 ## ANFH project
 
 Free mobile trainings for ANFH members, made with ANFH PACA and ARS PACA: nasopharyngeal sampling for the RT-PCR test, then the antigen test, validated by the French Society for Microbiology. They ran on the ANFH learning platform and in the Simango app ([Simango news, archived](https://web.archive.org/web/20210422142539/https://simango.fr/actualites/nouvelle-formation-test-antigenique-proposee-par-lanfh-et-simango/)).
-
-<img src="assets/images/simango/anfh-rhino-3d.png" alt="ANFH training: nasopharyngeal sampling in 3D" width="424">
-<img src="assets/images/simango/anfh-rhino-gesture.png" alt="ANFH training: swab angle explained step by step" width="424">
 
 Both mobile apps are cross-platform (Web, Android, iOS) and compatible with SCORM learning platforms. I designed and built many custom Visual Scripting nodes for them, and set up GitLab CI to speed up production.
 
