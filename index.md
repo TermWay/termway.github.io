@@ -8,7 +8,7 @@ layout: default
 
 12 years of real-time 3D development in virtual and augmented reality, mostly with Unity and C#: research (Inria, INSA Rennes, CNRS), video games and medical software.
 
-[LinkedIn](https://www.linkedin.com/in/quentin-petit-irvr) | [GitHub](https://github.com/TermWay)
+[LinkedIn](https://www.linkedin.com/in/quentin-petit-irvr)
 
 # Avatar Medical (2024-2026)
 
@@ -34,11 +34,15 @@ Software engineer in a video game studio, Rennes. Unity and C#.
 
 Multiplayer game released on Steam in 2022 (Unity, Steam SDK, PlayFab), finalised with the team. I implemented the expedition mode, fixed many multiplayer bugs and built test tools (automated tests, several local sessions on one PC).
 
+{% include youtube.html id="G31gYzE3mIs" %}
+
 <iframe src="https://store.steampowered.com/widget/802120/" frameborder="0" width="646" height="190"></iframe>
 
 ## Game prototypes: OBEC and Aurore
 
 I led the architecture of these prototypes, did much of the URP post-processing and the outline effects, and set up the Visual Scripting scenario system.
+
+{% include youtube.html id="TbaZRU2NFK0" %}
 
 <iframe src="https://store.steampowered.com/widget/2689450/" frameborder="0" width="646" height="190"></iframe>
 
