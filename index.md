@@ -99,9 +99,16 @@ Both mobile apps are cross-platform (Web, Android, iOS) and compatible with SCOR
 
 # Personal project (2019)
 
-## Unity asset: TimeframeUI
+## TimeframeUI: a performance monitor for Unity
 
-A simple UI to monitor performance in Unity: [GitLab](https://gitlab.com/TermWay/TimeframeUI) · [Asset Store](https://assetstore.unity.com/packages/tools/gui/timeframeui-156810) · [WebGL demo](https://termway.gitlab.io/TimeframeUI/)
+A free, open-source (MIT) Unity asset, published on the Asset Store in December 2019. It shows frame time and frame rate in an on-screen table and a live graph. [GitLab](https://gitlab.com/TermWay/TimeframeUI) · [Asset Store](https://assetstore.unity.com/packages/tools/gui/timeframeui-156810) · [WebGL demo](https://termway.gitlab.io/TimeframeUI/)
+
+- **Statistics:** current, average, minimum, maximum and percentiles over a configurable window of frames, in milliseconds and frames per second. Each statistic can be drawn on the graph as a line or as bars, in its own colour.
+- **Lightweight:** the graph is a small texture with one column updated per frame, so the monitor itself stays cheap to render.
+- **Easy to add:** one component, or one entry in the GameObject > UI menu, with a custom inspector. It also ships as a single C# file to drop into any project.
+- **Broad compatibility:** tested on Unity 5.6, 2017.4 LTS, 2018.4 LTS and 2019.2.
+- **Unit tests:** 24 tests cover the statistics code.
+- **Continuous integration:** I built a reusable [GitLab CI template for Unity](https://gitlab.com/TermWay/CiTemplateUnity3D), starting from gableroux's open-source Docker images. On every push it builds the project with four Unity versions and for Windows, Linux, macOS and WebGL, runs the tests, packages the .unitypackage and the single-file version, and publishes the WebGL demo and the downloads on GitLab Pages.
 
 <div class="media cols-2">
 {% include youtube_split.html id="z3vvzFiFVWQ" %}
